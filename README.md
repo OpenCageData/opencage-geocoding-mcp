@@ -13,7 +13,7 @@ This server allows you to convert between addresses and geographic coordinates.
 
 ## Prerequisites
 
-1. **Node.js** (version 20 or higher)
+1. **Node.js** (version 22 or higher)
 2. **OpenCage geocoding API Key**: Sign up on [the OpenCage website](https://opencagedata.com/) to get a free-trial geocoding API key
 
 ## Installation
